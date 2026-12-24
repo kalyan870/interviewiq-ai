@@ -10,6 +10,12 @@ InterviewIQ AI is a full-stack mock-interview platform that conducts a role-spec
 
 **[Open the live application →](https://ai-mock-interview-lime-beta.vercel.app)**
 
+## Live preview
+
+![Live screenshot of InterviewIQ AI](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://ai-mock-interview-lime-beta.vercel.app)
+
 ## Portfolio highlights
 
 - Built an adaptive interview engine that evolves from evaluation to a difficulty decision, targeted follow-up, or next question.
