@@ -1,5 +1,13 @@
 # InterviewIQ AI
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://ai-mock-interview-lime-beta.vercel.app)
+
+🌐 **Live App:** [https://ai-mock-interview-lime-beta.vercel.app](https://ai-mock-interview-lime-beta.vercel.app)
+
+<!-- live-demo:end -->
+
+
 > **AI-powered interview intelligence for deliberate practice.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20InterviewIQ%20AI-246BFE?style=for-the-badge)](https://ai-mock-interview-lime-beta.vercel.app)
